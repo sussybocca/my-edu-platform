@@ -1,0 +1,22 @@
+export const codingLessons = [
+  { title: "Variables and Data Types", description: "Learn to declare variables and use basic data types." },
+  { title: "Functions", description: "Create reusable functions and understand parameters." },
+  { title: "Conditional Statements", description: "Use if-else and switch statements." },
+  { title: "Loops", description: "Learn for, while, and do-while loops." },
+  { title: "Arrays", description: "Store and manipulate collections of data." },
+  { title: "Objects", description: "Understand objects and key-value pairs." },
+  { title: "Strings", description: "Manipulate strings and use string methods." },
+  { title: "Numbers", description: "Perform arithmetic operations and rounding." },
+  { title: "Boolean Logic", description: "Work with true/false values and logical operators." },
+  { title: "Functions with Return Values", description: "Return results from functions and use them." },
+  { title: "Scope and Hoisting", description: "Understand local and global scope." },
+  { title: "DOM Manipulation", description: "Use JavaScript to modify HTML elements." },
+  { title: "Events", description: "Handle click, input, and other events." },
+  { title: "Error Handling", description: "Use try-catch blocks to handle errors." },
+  { title: "Arrays Methods", description: "Learn map, filter, reduce, and forEach." },
+  { title: "Objects and Arrays Combined", description: "Manipulate arrays of objects." },
+  { title: "Basic Algorithm: Sorting", description: "Implement simple sorting algorithms." },
+  { title: "Basic Algorithm: Searching", description: "Implement linear and binary search." },
+  { title: "Recursion Basics", description: "Understand and implement recursion." },
+  { title: "Mini Project: Calculator", description: "Build a simple calculator using learned concepts." }
+];
